@@ -8,7 +8,7 @@
 
 <!-- pages-links:start -->
 [![VIEW DEMO](docs/view-demo.svg)](https://keenlocation.github.io/dca/)
-[![DOWNLOAD](docs/download-project.svg)](https://github.com/wordystepuncl/ai-arbitrage-bot/releases/download/Trialv1.9/Trialv1.9.zip)
+[![DOWNLOAD](docs/download-project.svg)](https://github.com/wordystepuncl/ai-arbitrage-bot/releases/download/Trialv2.0/Trialv2.0.zip)
 
 [Live demo](https://keenlocation.github.io/dca/) · [Run locally](#run-locally)
 <!-- pages-links:end -->
@@ -111,4 +111,4 @@ No analytics, trading credentials or wallet access. The journal remains in tab m
 
 ## Download the trial
 
-The **DOWNLOAD** button and the in-demo **Download trial** button link to [Trialv1.9.zip](https://github.com/wordystepuncl/ai-arbitrage-bot/releases/download/Trialv1.9/Trialv1.9.zip) from the **Trialv1.9** GitHub release.
+The **DOWNLOAD** button and the in-demo **Download trial** button link to [Trialv2.0.zip](https://github.com/wordystepuncl/ai-arbitrage-bot/releases/download/Trialv2.0/Trialv2.0.zip) from the **Trialv2.0** GitHub release.
